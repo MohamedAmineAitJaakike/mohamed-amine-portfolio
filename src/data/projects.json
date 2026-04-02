@@ -1,0 +1,92 @@
+[
+  {
+    "name": "-Manipulateur-d-Automates-en-Langage-C",
+    "description": "Manipulateur d'automates en langage C.",
+    "language": "C",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/-Manipulateur-d-Automates-en-Langage-C"
+  },
+  {
+    "name": "-School-Management-System-JAVA-",
+    "description": "Système de gestion scolaire développé en Java.",
+    "language": "Java",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/-School-Management-System-JAVA-"
+  },
+  {
+    "name": "Application-Client-Serveur-de-Carnet-de-Contacts-avec-Sockets-en-C",
+    "description": "Application Client/Serveur de carnet de contacts utilisant les Sockets.",
+    "language": "C",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Application-Client-Serveur-de-Carnet-de-Contacts-avec-Sockets-en-C"
+  },
+  {
+    "name": "Application-Web-de-Chat",
+    "description": "Application Web de Chat en temps réel.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Application-Web-de-Chat"
+  },
+  {
+    "name": "Coop_Eco",
+    "description": "Plateforme web coopérative écologique.",
+    "language": "ASP.NET",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Coop_Eco"
+  },
+  {
+    "name": "Cv-Pro-App",
+    "description": "Générateur de CV Professionnel.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Cv-Pro-App"
+  },
+  {
+    "name": "Dashboard-Produits-",
+    "description": "Tableau de bord de gestion de produits.",
+    "language": "HTML",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Dashboard-Produits-"
+  },
+  {
+    "name": "E-LearningPlatform",
+    "description": "Plateforme locale de E-Learning avec gestion de cours et évaluations.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/E-LearningPlatform"
+  },
+  {
+    "name": "Email-Manager-",
+    "description": "Outil de gestion et planification des emails.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Email-Manager-"
+  },
+  {
+    "name": "Eventura_Team",
+    "description": "Application de gestion d'événements pour les équipes.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Eventura_Team"
+  },
+  {
+    "name": "FlashMarket-ASP",
+    "description": "Boutique en ligne type Marketplace développée en ASP.NET.",
+    "language": "ASP.NET",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/FlashMarket-ASP"
+  },
+  {
+    "name": "Gestion-de-Laboratoires-avec-Semaphores-et-Threads-en-C",
+    "description": "Simulation de gestion de laboratoires en C avec IPC.",
+    "language": "C",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Gestion-de-Laboratoires-avec-S-maphores-et-Threads-en-C"
+  },
+  {
+    "name": "Petition-CivAct",
+    "description": "Application web de pétitions citoyennes.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Petition-CivAct"
+  },
+  {
+    "name": "Traitement-Images-Python",
+    "description": "Scripts complets de traitement d'images utilisant OpenCV.",
+    "language": "Python",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Traitement-Images-Python"
+  },
+  {
+    "name": "Web-Scraping-Appels-Offres-Maroc",
+    "description": "Outil web scraping d'appels d'offres au Maroc.",
+    "language": "PHP",
+    "html_url": "https://github.com/MohamedAmineAitJaakike/Web-Scraping-Appels-Offres-Maroc"
+  }
+]

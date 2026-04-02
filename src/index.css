@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #0f181b;
+  --color-brand-base: #152226;
+  --color-brand-light: #1b2c31;
+  --color-gold-light: #f2d06b;
+  --color-gold-base: #d4af37;
+  --color-gold-dark: #a68420;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-brand-dark);
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar matching the dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-dark); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-light); 
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-base); 
+}
+
+.giant-text-bg {
+  font-size: clamp(8rem, 25vw, 25rem);
+  line-height: 1;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0));
+  pointer-events: none;
+  user-select: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  white-space: nowrap;
+}
+
+.glass-badge {
+  background: rgba(27, 44, 49, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
